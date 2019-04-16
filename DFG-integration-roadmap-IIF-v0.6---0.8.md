@@ -6,6 +6,14 @@ Current version IIF 0.5.5 (April 2019)
 * IIF v0.8.x fix all the issues and API in welding old IIF with DFG to get the desired behavior. 
   * We should have the cloud versions of the interface and Terminus (mirror local/cloud) should be available
 
+## DFG Dev Roadmap
+
+- [ ] Satisfy IIF solver requirements
+  - [ ] now solve graph efficiently local or cloud,
+  - [ ] how to push solve results back?
+- [ ] Next, small data, big data.
+- [ ] Also remember mirroring.
+
 ## Fundamental Data elements in DFG objects
 
 https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF
