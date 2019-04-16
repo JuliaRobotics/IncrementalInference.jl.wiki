@@ -6,6 +6,10 @@ Current version IIF 0.5.5 (April 2019)
 * IIF v0.8.x fix all the issues and API in welding old IIF with DFG to get the desired behavior. 
   * We should have the cloud versions of the interface and Terminus (mirror local/cloud) should be available
 
+## Fundamental Data elements in DFG objects
+
+https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF
+
 ## Keep in mind payload definitions
 
 Graff or ZMQ:
