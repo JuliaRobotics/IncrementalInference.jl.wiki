@@ -30,6 +30,8 @@ Steps involved with numerically initializing the Bayes (Junction) tree from scra
 
 8.) response `:upsolved`
 
-9.) progress to parent clique
+9.) store up solve belief message in parent
+
+10.) progress to parent clique
 
 
