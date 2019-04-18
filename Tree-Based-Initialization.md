@@ -4,7 +4,7 @@ Steps involved with numerically initializing the Bayes (Junction) tree from scra
 
 - iterative and asynchronous upward init process triggered
 
-## Start with attempting upward initialization of leave clique
+## Start with attempting upward initialization of leaf clique
 
 1.) try clique up init `tryCliqUpInit!`
 
