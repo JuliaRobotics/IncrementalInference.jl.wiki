@@ -9,15 +9,19 @@ Steps involved with numerically initializing the Bayes (Junction) tree from scra
 1.) try clique up init `tryCliqUpInit!`
 
 2.a.) -
+
 2.b.) response `:needdwnmsg`
 
 3.a.) -
+
 3.b.) block at parent till all sibling produce up response
 
 4.a.) -
+
 4.b.) construct down init msg from parent
 
 5.a.) -
+
 5.b.) try cliq down init operation, `doCliqAutoInitDown!`
 
 6.) response `:initialized`
