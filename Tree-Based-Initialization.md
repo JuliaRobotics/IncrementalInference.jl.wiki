@@ -14,7 +14,7 @@ Steps involved with numerically initializing the Bayes (Junction) tree from scra
 
 3.a.) -
 
-3.b.) block at parent till all sibling produce up response
+3.b.) block at parent till all siblings produce up response
 
 4.a.) -
 
