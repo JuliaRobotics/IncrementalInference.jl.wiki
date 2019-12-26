@@ -10,3 +10,4 @@ Next steps are:
 ### Reference Issues or PRs
 
 - https://github.com/JuliaRobotics/IncrementalInference.jl/pull/468
+- https://github.com/JuliaRobotics/IncrementalInference.jl/issues/467
