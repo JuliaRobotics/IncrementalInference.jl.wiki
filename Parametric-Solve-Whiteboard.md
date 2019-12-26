@@ -6,3 +6,7 @@ Next steps are:
 - Calculate the covariance of each clique to ensure Gaussian belief propagation can be performed;
 - Expand to manifolds and mixed manifolds;
 - Integrate parametric solution alongside non-parametric solution through common API and defaults.
+
+### Reference Issues or PRs
+
+- https://github.com/JuliaRobotics/IncrementalInference.jl/pull/468
