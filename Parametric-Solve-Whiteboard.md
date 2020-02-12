@@ -11,6 +11,8 @@ Next steps are:
 
 - https://onlinelibrary.wiley.com/doi/pdf/10.1002/9780470824566.app1
 - https://julianlsolvers.github.io/Optim.jl/stable/#examples/generated/maxlikenlm/
+- https://apps.dtic.mil/dtic/tr/fulltext/u2/a537233.pdf
+- http://ais.informatik.uni-freiburg.de/publications/papers/tipaldiIROS07.pdf
 
 ### Reference Issues or PRs
 
