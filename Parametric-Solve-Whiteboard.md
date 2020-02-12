@@ -7,6 +7,11 @@ Next steps are:
 - Expand to manifolds and mixed manifolds;
 - Integrate parametric solution alongside non-parametric solution through common API and defaults.
 
+#### How to get Covariance Estimates
+
+- https://onlinelibrary.wiley.com/doi/pdf/10.1002/9780470824566.app1
+- https://julianlsolvers.github.io/Optim.jl/stable/#examples/generated/maxlikenlm/
+
 ### Reference Issues or PRs
 
 - https://github.com/JuliaRobotics/IncrementalInference.jl/pull/468
