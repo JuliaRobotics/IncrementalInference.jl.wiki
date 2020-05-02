@@ -3,7 +3,7 @@
 
 ## Deprecation
 
-### JT Proposal
+### Deprecate Struct Field
 When working with a field of a structure directly (in the Caesar ecosystem). I prefer the dot notation with `get/setproperty[!]` overloaded if needed.
 - It is easier to read and clearer that you are working with a reference:
     - `val1 = mytype.a[1]` 
