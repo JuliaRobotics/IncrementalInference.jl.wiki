@@ -38,3 +38,18 @@ julia> MyType(5).old
 └ @ Main untitled-69d23f940d4201fb549f03efe37c8103:11
 5
 ```
+
+## Static Parameters
+
+```julia
+struct Prior{T} <: AbstractPrior where T <: SamplableBelief
+  Z::T
+end
+```
+
+it should be
+```julia
+struct Prior{T<: SamplableBelief} <: AbstractPrior
+  Z::T
+end
+```
