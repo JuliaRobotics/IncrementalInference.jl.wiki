@@ -41,13 +41,13 @@ julia> MyType(5).old
 
 ## Static Parameters
 
+This is bad:
 ```julia
 struct Prior{T} <: AbstractPrior where T <: SamplableBelief
   Z::T
 end
 ```
-
-it should be
+This is good:
 ```julia
 struct Prior{T<: SamplableBelief} <: AbstractPrior
   Z::T
