@@ -1,6 +1,10 @@
 Copyright NavAbility (2020) - All rights reserved.
 
 
+## Using Traits
+
+https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issuecomment-666695221
+
 ## Deprecation
 
 ### Deprecate Struct Field
