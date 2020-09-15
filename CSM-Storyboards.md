@@ -1,4 +1,4 @@
-# Solving for any Tree we get
+# Solving for any Tree
 
 ## Regular Clique Solve (Have Init)
 
