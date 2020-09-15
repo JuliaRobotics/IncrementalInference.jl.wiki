@@ -1,5 +1,6 @@
+# Solving for any Tree we get
 
-# Regular Clique Solve (Have Init)
+## Regular Clique Solve (Have Init)
 
 - status=null
 - cannot MarginalizedRecycle
@@ -14,7 +15,7 @@
 - do down solve (status=downsolved)
 - exit
 
-# Leaf-Init Clique Sequence
+## Leaf-Init Clique Sequence
 
 - status=null
 - cannot MarginalizedRecycle
@@ -35,7 +36,7 @@
 - do down solve
 - exit
 
-# Regular Clique Sequence (down init chain)
+## Regular Clique Sequence (down init chain)
 
 - status=null
 - cannot MarginalizedRecycle
