@@ -24,6 +24,7 @@
 - should clique do up solve
 - No Children
 - clique is not initialized
+- clique is not able to initialize
 - status=needdownmsg
 - wait until siblings have status
 - wait until parent has down init message
