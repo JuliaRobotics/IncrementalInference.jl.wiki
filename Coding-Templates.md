@@ -62,3 +62,10 @@ end
 
 From style guide [docs](https://docs.julialang.org/en/v1/manual/style-guide/#Avoid-confusion-about-whether-something-is-an-instance-or-a-type-1): Decide whether the concept in question will be written as MyType or MyType(), and stick to it.
 The preferred style is to use instances by default, and only add methods involving Type{MyType} later if they become necessary to solve some problem.
+
+## Stopping An Async Task
+
+```julia
+tsk = @async sleep(100)
+schedule(tsk, InterruptException(), error=true)
+```
