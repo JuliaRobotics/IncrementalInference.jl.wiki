@@ -69,3 +69,11 @@ The preferred style is to use instances by default, and only add methods involvi
 tsk = @async sleep(100)
 schedule(tsk, InterruptException(), error=true)
 ```
+
+## Get Local Code Coverage
+
+```julia
+using Coverage
+coverage = process_folder()
+LCOV.writefile("lcov.info", coverage)
+```
