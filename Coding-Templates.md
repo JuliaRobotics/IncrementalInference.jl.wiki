@@ -98,7 +98,7 @@ BSON.@save io model
 
 io_ = PipeBuffer(take!(io))
 
-BSON.@load io_
+BSON.@load io_ model
 ```
 
 Also see:
