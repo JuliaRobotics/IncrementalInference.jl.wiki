@@ -77,3 +77,29 @@ using Coverage
 coverage = process_folder()
 LCOV.writefile("lcov.info", coverage)
 ```
+
+## BSON IOBuffer and Base64
+
+```julia
+# the object you wish to store as binary
+# using Flux
+model = Chain(Dense(5,2), Dense(2,3))
+
+io = IOBuffer()
+
+# iob64 = Base64EncodePipe(io)
+# using BSON
+BSON.@save io model
+
+# close(iob64)
+
+# get base64 binary
+# sdata = String(take!(io))
+
+io_ = PipeBuffer(take!(io))
+
+BSON.@load io_
+```
+
+Also see:
+https://github.com/JuliaIO/BSON.jl/issues/64
