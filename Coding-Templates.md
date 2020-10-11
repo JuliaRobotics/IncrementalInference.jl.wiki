@@ -96,7 +96,8 @@ BSON.@save io model
 # get base64 binary
 # sdata = String(take!(io))
 
-io_ = PipeBuffer(take!(io))
+io_ = PipeBuffer(base64decode(sdata))
+# io_ = PipeBuffer(take!(io_))
 
 BSON.@load io_ model
 ```
