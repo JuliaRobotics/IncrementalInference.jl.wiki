@@ -1,5 +1,19 @@
 # Solving for any Tree
 
+## Regular Clique Pattern
+
+https://github.com/JuliaRobotics/IncrementalInference.jl/issues/855#issuecomment-701213747
+
+The cliques are scheduled by the repeating pattern:
+- ....
+- send up
+- wait for down
+- do some down stuff
+- send down
+- wait for up
+- do some up stuff
+- ....
+
 ## Regular Clique Solve (Have Init)
 
 - status=null
