@@ -5,6 +5,10 @@ Copyright NavAbility (2020) - All rights reserved.
 
 https://github.com/JuliaRobotics/IncrementalInference.jl/issues/783#issuecomment-666695221
 
+## Union Splitting
+
+Tim Holy blog post: https://julialang.org/blog/2018/08/union-splitting/
+
 ## Deprecation
 
 ### Deprecate Struct Field
